@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+
+# Real data folders (your actual monthly data stays local)
+# Only ignore year folders at root level, not in examples/
+/20*/
